@@ -1,0 +1,38 @@
+# ---- AI / 协作文档（不提交远程）----
+AGENTS.md
+AGENT.MD
+AI开发组织架构.md
+项目需求.md
+aiDoc/
+docs/
+.claude/
+.cursor/
+.codex/
+.trae/
+.aone_copilot/
+.agents/
+.gemini/
+specs/
+
+# ---- 评估用的上游副本 ----
+_gva_eval/
+
+# ---- 密钥与本地配置 ----
+.env
+.env.*
+!.env.example
+
+# ---- Docker 数据卷 ----
+.docker-data/
+
+# ---- 依赖与构建产物 ----
+node_modules/
+dist/
+*.exe
+*.log
+
+# ---- IDE / 系统 ----
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
